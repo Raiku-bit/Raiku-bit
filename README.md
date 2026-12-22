@@ -14,12 +14,13 @@ const Raiku: Developer = {
   username: "Raiku-bit",
   role: "Software Developer",
   status: "Developing things",
-  isOpenToWork: false,
+  isOpenToWork: true,
   skills: [
-    "JavaScript", "TypeScript", "C++", 
+    "JavaScript", "TypeScript", "Go", 
     "React", "Git", "SQL"
   ]
 };
 ```
 
 
+Full-Stack Developer. I enjoy innovation and creating solutions :bug: 
